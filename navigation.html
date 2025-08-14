@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>geolocation api</h1>
+   <p id = 'location' > </p> 
+   <p id = 'locationi' > </p> 
+   <button onclick = 'getlocation()'> verify location</button>
+  <script>
+    function getPositon(position){
+        lat = position.coords.latitude
+        long = position.coords.longitude
+        console.log(lat , long , position        )
+        document.getElementById('location').innerHTML = 'latitude is : ' + lat   
+        document.getElementById('locationi').innerHTML = 'longitude is : ' + long
+
+        fetch(
+
+
+
+        
+        )
+    
+    }
+    
+   </script>
+   <script>function getlocation(){
+    if(navigator.geolocation){
+        navigator.geolocation.getCurrentPosition(getPositon)
+        
+}
+   }
+   
+   
+   
+   </script>
+</body>
+</html>
